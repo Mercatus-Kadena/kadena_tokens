@@ -546,6 +546,18 @@ mainnet:
       - type: github
         url: https://github.com/SmartPacts/spt
 
+  free.otm:
+    symbol: OTM
+    name: Over The Min
+    description: overthemin.com rewards system
+    img: img/otm.png
+    color: "#1d4ed8"
+    totalSupply: 60000000
+    precision: 12
+    socials:
+      - type: website
+        url: https://overthemin.com
+
 testnet:
   coin:
     symbol: KDA
@@ -577,18 +589,6 @@ testnet:
         url: https://www.mattatoken.fun/
       - type: twitter
         url: https://x.com/MattaToken
-
-  free.otm:
-    symbol: OTM
-    name: Over The Min
-    description: overthemin.com rewards system
-    img: img/otm.png
-    color: "#1d4ed8"
-    totalSupply: 60000000
-    precision: 12
-    socials:
-      - type: website
-        url: https://overthemin.com
 
 blacklist:
   - lago.USD2
